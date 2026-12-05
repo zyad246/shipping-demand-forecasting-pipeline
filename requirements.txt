@@ -1,0 +1,12 @@
+#
+apache-airflow==2.8.1
+apache-airflow-providers-apache-spark
+apache-airflow-providers-apache-kafka
+apache-airflow-providers-postgres
+pyspark==3.5.0
+kafka-python==2.0.2
+psycopg2-binary==2.9.9
+pandas==2.2.2
+numpy==1.26.4
+faker==24.9.0
+jsonschema==4.22.0
