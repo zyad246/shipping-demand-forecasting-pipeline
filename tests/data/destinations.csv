@@ -1,0 +1,4 @@
+destination_id,country,region,timezone
+101,USA,North America,America/New_York
+102,Germany,Europe,Europe/Berlin
+103,Egypt,Africa,Africa/Cairo
