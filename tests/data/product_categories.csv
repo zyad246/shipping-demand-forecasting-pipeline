@@ -1,0 +1,4 @@
+product_category_id,category_name,parent_category
+10,Electronics,
+11,Phones,Electronics
+12,Accessories,Electronics
