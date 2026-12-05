@@ -64,7 +64,3 @@ Requirements: Docker, Python 3.11+, the [Astro CLI](https://www.astronomer.io/do
 - Dimensional modeling with a Postgres star schema
 - Workflow orchestration with Airflow DAGs on the Astro runtime
 - Unit tests for the Spark jobs, the forecast logic and the DAG
-
-## Status
-
-Work in progress. This repository is private while it is being reviewed.
