@@ -1,0 +1,4 @@
+customer_id,customer_name,customer_region,customer_segment
+1,Acme Corp,North,Enterprise
+2,Globex Inc,East,SMB
+3,Initech,West,Enterprise
